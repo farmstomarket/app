@@ -34,11 +34,11 @@ export function HeroVisual({ dict }: { dict: Dictionary["heroVisual"] }) {
     <div className="relative mx-auto w-full max-w-[560px] pb-[6%]">
       <div
         data-intro="panel"
-        className="relative aspect-[4/4.3] overflow-hidden rounded-[32px] bg-brand"
+        className="relative aspect-[4/4.3] overflow-hidden rounded-[32px] bg-green-50"
       >
         <div
           data-glow
-          className="absolute top-[4%] left-[18%] aspect-square w-[86%] rounded-full bg-[radial-gradient(circle,rgba(255,255,255,0.5)_0%,rgba(255,255,255,0)_65%)]"
+          className="absolute top-[4%] left-[18%] aspect-square w-[86%] rounded-full bg-[radial-gradient(circle,rgba(0,232,52,0.18)_0%,rgba(0,232,52,0)_65%)]"
         />
         <div data-intro="up" className="absolute inset-0">
           <div data-float="4" className="absolute inset-0">
