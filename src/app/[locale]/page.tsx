@@ -14,6 +14,9 @@ import { siteConfig } from "@/config/site";
 import { getDictionary, getLocale } from "@/i18n/dictionaries";
 
 const { stores } = siteConfig;
+const ORG_ID = `${siteConfig.url}/#organization`;
+const SYNTHI_ID = "https://synthi-ai.com/#organization";
+
 const app = (name: string, description: string, links: (string | null)[]) => {
   const urls = links.filter((l): l is string => Boolean(l));
   return {
@@ -21,6 +24,8 @@ const app = (name: string, description: string, links: (string | null)[]) => {
     "@type": "MobileApplication",
     name,
     description,
+    publisher: { "@id": ORG_ID },
+    author: { "@id": SYNTHI_ID },
     operatingSystem: urls.map((u) => (u.includes("apple.com") ? "iOS" : "Android")).join(", "),
     applicationCategory: "BusinessApplication",
     inLanguage: ["fr", "en"],
@@ -59,9 +64,23 @@ export default async function Home() {
     {
       "@context": "https://schema.org",
       "@type": "Organization",
+      "@id": ORG_ID,
       name: siteConfig.name,
+      alternateName: "Farms to Market",
       url: siteConfig.url,
       logo: `${siteConfig.url}/icon.png`,
+      description:
+        "Farm'sToMarket builds the trust infrastructure of African agriculture: mobile apps that connect farmers, buyers and carriers with escrow-secured payments and tracked delivery.",
+      knowsAbout: [
+        "Agricultural marketplace",
+        "AgroBank escrow payments",
+        "GPS delivery tracking",
+        "Commodity exchange",
+      ],
+      areaServed: [
+        { "@type": "Country", name: "Cameroon" },
+        { "@type": "Place", name: "Africa" },
+      ],
       sameAs: [
         stores.googlePlay,
         stores.appStore,
@@ -74,6 +93,18 @@ export default async function Home() {
         email: siteConfig.contact.support,
         availableLanguage: ["fr", "en"],
       },
+      subOrganization: { "@id": SYNTHI_ID },
+    },
+    {
+      "@context": "https://schema.org",
+      "@type": "Organization",
+      "@id": SYNTHI_ID,
+      name: "SYNTHI-AI",
+      url: "https://synthi-ai.com",
+      sameAs: "https://synthi-ai.com",
+      description:
+        "The technology division behind Farm'sToMarket. SYNTHI-AI builds the Farm'sToMarket and Farm'sToMarket Pro mobile apps.",
+      parentOrganization: { "@id": ORG_ID },
     },
     {
       "@context": "https://schema.org",
@@ -81,6 +112,7 @@ export default async function Home() {
       name: siteConfig.name,
       url: siteConfig.url,
       inLanguage: ["fr", "en"],
+      publisher: { "@id": ORG_ID },
     },
   ];
 

@@ -1,0 +1,36 @@
+# Farm'sToMarket
+
+> Farm'sToMarket is a mobile app that connects farmers, buyers and carriers across African agriculture in one place: sell at a fair price, buy at the source, and deliver with full traceability. Payments are secured by AgroBank escrow and released only once delivery is confirmed by QR code, with zero transaction fees and live GPS tracking. Available in French and English, free to download.
+
+Farm'sToMarket is published by the organization Farm'sToMarket. Its technology is built by SYNTHI-AI (https://synthi-ai.com), the technology division behind the apps. This site (https://app.farmstomarket.io) is the download landing page for the mobile apps.
+
+## Apps
+- **Farm'sToMarket** (Android, iOS): the marketplace for farmers, buyers and carriers. Sell direct, escrow payment via AgroBank, GPS delivery tracking, QR handover, and a commodity exchange with live prices.
+  - Google Play: https://play.google.com/store/apps/details?id=com.i4u.synthi_ai.farms2market_mobile
+- **Farm'sToMarket Pro** (Android, iOS): supply-chain management for cooperatives, distributors, carriers and quality controllers. Manage farmers, orders, deliveries and finances in one app.
+  - Google Play: https://play.google.com/store/apps/details?id=com.i4u.synthi_ai.farms2markets_agents
+
+## Who it is for
+- Farmers, breeders and cooperatives: list harvests, set prices with live market rates, manage orders and sales.
+- Buyers (retailers, restaurants, processors): buy fresh local produce direct from the farm; funds released only on delivery.
+- Carriers and drivers: accept delivery jobs, plan routes, confirm handover by QR code.
+
+## How it works
+1. A farmer lists crops, livestock or produce and sets a price.
+2. A buyer orders and pays at checkout; the funds are held in AgroBank escrow.
+3. Delivery is tracked by GPS and confirmed by QR code; escrow then releases payment to the seller.
+
+## Key facts
+- Free to download, with zero transaction fees.
+- Secure payment through AgroBank escrow.
+- Live GPS tracking and QR-code handover.
+- Commodity exchange with live prices and trends.
+- Languages: French and English.
+- Focus: African agriculture.
+
+## Entities
+- **Farm'sToMarket** (also written Farms to Market): the organization and publisher of the apps (https://app.farmstomarket.io).
+- **SYNTHI-AI** (https://synthi-ai.com): the technology division that builds the apps.
+- **AgroBank**: the escrow and payment layer that secures every transaction.
+- **Faroya** (https://faroya.farmstomarket.io): the agro-pastoral commodity exchange in the same ecosystem.
+- Contact: support@farmstomarket.io, contact@farmstomarket.io
